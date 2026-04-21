@@ -1,0 +1,5 @@
+host/
+kernel-abl/
+*.gz
+vmlinux
+
